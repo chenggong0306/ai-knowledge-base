@@ -1,0 +1,50 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+.Python
+*.so
+.eggs
+*.egg-info
+.venv
+venv
+ENV
+
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# 构建产物
+dist
+build
+*.egg
+
+# 数据文件（使用卷挂载）
+data/
+
+# 文档
+*.md
+!README.md
+
+# 测试
+.pytest_cache
+.coverage
+htmlcov
+
+# 其他
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+

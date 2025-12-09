@@ -1,9 +1,28 @@
 [project]
 name = "rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "基于大模型的企业知识库系统"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "langchain>=1.1.2",
+    "fastapi",
+    "uvicorn[standard]",
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "langchain-chroma",
+    "chromadb",
+    "python-multipart",
+    "pypdf",
+    "python-docx",
+    "openpyxl",
+    "aiosqlite",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "loguru>=0.7.3",
+    "rank-bm25>=0.2.2",
+    "jieba>=0.42.1",
 ]
+
+
